@@ -1,0 +1,107 @@
+/* UI Fixes CSS */
+
+/* Ensure existing Bootstrap components work properly */
+.alert {
+  position: relative;
+  padding: 1rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+}
+
+.alert-success {
+  color: #0f5132;
+  background-color: #d1e7dd;
+  border-color: #badbcc;
+}
+
+.alert-danger {
+  color: #842029;
+  background-color: #f8d7da;
+  border-color: #f5c2c7;
+}
+
+.spinner-border {
+  display: inline-block;
+  width: 2rem;
+  height: 2rem;
+  vertical-align: -0.125em;
+  border: 0.25em solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spinner-border 0.75s linear infinite;
+}
+
+@keyframes spinner-border {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.2em;
+}
+
+/* Ensure dark mode works with existing elements */
+[data-theme="dark"] .alert-success {
+  color: #75b798;
+  background-color: #051b11;
+  border-color: #0c4b33;
+}
+
+[data-theme="dark"] .alert-danger {
+  color: #ea868f;
+  background-color: #2c0b0e;
+  border-color: #842029;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .ms-auto {
+    margin-left: 0 !important;
+  }
+}
+
+/* Profile card adjustments */
+.profile-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+.education-item {
+  transition: transform 0.2s ease-in-out;
+}
+
+.education-item:hover {
+  transform: translateY(-3px);
+}
+
+/* Background utility classes */
+.bg-gray-100 {
+  background-color: var(--gray-100);
+}
+
+/* Button adjustments */
+.btn-close {
+  box-sizing: content-box;
+  width: 1em;
+  height: 1em;
+  padding: 0.25em 0.25em;
+  color: #000;
+  background: transparent url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e") center/1em auto no-repeat;
+  border: 0;
+  border-radius: 0.375rem;
+  opacity: 0.5;
+}
+
+.btn-close:hover {
+  color: #000;
+  text-decoration: none;
+  opacity: 0.75;
+}
+
+[data-theme="dark"] .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
